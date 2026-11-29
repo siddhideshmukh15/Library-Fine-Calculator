@@ -1,20 +1,20 @@
 
-# 
 # Library Fine Management System
 
 ## Description
-A beginner-friendly Python application to calculate library fines, manage student records, track fine payments, and view fine summaries.
+A Python-based application to calculate library fines, manage student records, track payments, and organize fine details.
 
 ## Features
-- Calculate fines based on late days.
 - Enter student and book details.
+- Calculate fines based on late days.
 - View all fine records.
 - Pay pending fines.
 - Search students by name.
 - Delete fine records.
-- View total, paid, and pending amounts.
+- View total, paid, and pending fine amounts.
 - View paid and unpaid records.
-- Count total records.
+- Update unpaid records.
+- Menu-driven interface.
 
 ## Fine Calculation Rules
 - 1–5 days: ₹2 per day
@@ -31,26 +31,20 @@ A beginner-friendly Python application to calculate library fines, manage studen
 - Lists and nested lists
 - While loops and for loops
 - Conditional statements
-- List methods (`append()` and `pop()`)
+- User input
+- List methods (`append()`, `pop()` and `sort()`)
 - List indexing
 - `enumerate()` function
 - String methods (`lower()`)
+- Lambda functions
 - Arithmetic operators
 
 ## Future Improvements
 - Store records permanently.
-- Add return dates.
+- Add book return dates.
 - Generate fine receipts.
-- Add payment history.
+- Maintain payment history.
 - Create a graphical user interface.
 
 ## Author
 **Siddhi Deshmukh**
-
-- Add a graphical user interface.
-
-## Author
-Siddhi Deshmukh
-
-
-
