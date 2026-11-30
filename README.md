@@ -1,4 +1,5 @@
 
+# 
 # Library Fine Management System
 
 ## Description
@@ -14,6 +15,7 @@ A Python-based application to calculate library fines, manage student records, t
 - View total, paid, and pending fine amounts.
 - View paid and unpaid records.
 - Update unpaid records.
+- Sort records by highest fine.
 - Menu-driven interface.
 
 ## Fine Calculation Rules
@@ -42,6 +44,13 @@ A Python-based application to calculate library fines, manage student records, t
 ## Future Improvements
 - Store records permanently.
 - Add book return dates.
+- Generate fine receipts.
+- Maintain payment history.
+- Create a graphical user interface.
+
+## Author
+**Siddhi Deshmukh**
+return dates.
 - Generate fine receipts.
 - Maintain payment history.
 - Create a graphical user interface.
