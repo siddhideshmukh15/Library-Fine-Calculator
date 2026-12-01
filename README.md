@@ -1,5 +1,3 @@
-
-# 
 # Library Fine Management System
 
 ## Description
@@ -16,13 +14,14 @@ A Python-based application to calculate library fines, manage student records, t
 - View paid and unpaid records.
 - Update unpaid records.
 - Sort records by highest fine.
+- Count total book records.
 - Menu-driven interface.
 
 ## Fine Calculation Rules
-- 1–5 days: ₹2 per day
-- 6–10 days: ₹5 per day
-- Above 10 days: ₹10 per day
 - 0 days: No fine
+- 1–5 days: ₹2 per day
+- 6–10 days: ₹5 per additional day after the first 5 days.
+- Above 10 days: ₹10 per additional day after the first 10 days.
 
 ## Technologies Used
 - Python 3
@@ -44,13 +43,6 @@ A Python-based application to calculate library fines, manage student records, t
 ## Future Improvements
 - Store records permanently.
 - Add book return dates.
-- Generate fine receipts.
-- Maintain payment history.
-- Create a graphical user interface.
-
-## Author
-**Siddhi Deshmukh**
-return dates.
 - Generate fine receipts.
 - Maintain payment history.
 - Create a graphical user interface.
