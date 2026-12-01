@@ -48,4 +48,4 @@ A Python-based application to calculate library fines, manage student records, t
 - Create a graphical user interface.
 
 ## Author
-**Siddhi Deshmukh**
+Siddhi Deshmukh
