@@ -40,6 +40,21 @@ A Python-based application to calculate library fines, manage student records, t
 - Lambda functions
 - Arithmetic operators
 
+ ## Return Book Feature
+
+- Allows users to mark a book as returned using its Record ID.
+- Checks whether the book has already been returned.
+- Prevents duplicate return entries.
+- Displays a confirmation message after successful return.
+- Tracks returned and not returned books.
+
+### Concepts Learned
+- Conditional statements (`if-else`)
+- For loops
+- List indexing
+- Updating list elements
+- User input and validation
+
 ## Future Improvements
 - Store records permanently.
 - Add book return dates.
