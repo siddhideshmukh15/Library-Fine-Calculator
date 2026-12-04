@@ -1,4 +1,4 @@
-# Library Fine Management System
+# # Library Fine Management System
 
 ## Description
 A Python-based application to manage library book records, calculate fines, track payments, and manage book returns.
@@ -35,6 +35,25 @@ A Python-based application to manage library book records, calculate fines, trac
 ## Concepts Learned
 - Variables and data types
 - Lists and nested lists
+- Functions
+- While loops and for loops
+- Conditional statements
+- Exception handling (`try-except`)
+- List methods (`append()`, `remove()`, `sort()`)
+- List indexing
+- Lambda functions
+- Built-in functions (`max()`, `min()`)
+- Arithmetic operators
+
+## Future Improvements
+- Store records permanently using file handling.
+- Generate downloadable payment receipts.
+- Add book issue and return dates.
+- Maintain payment history.
+- Create a graphical user interface.
+
+## Author
+**Siddhi Deshmukh**
 - Functions
 - While loops and for loops
 - Conditional statements
